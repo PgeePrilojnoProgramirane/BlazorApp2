@@ -22,6 +22,7 @@ namespace BlazorApp2.Shared
 
             [Required]
             public string zip { get; set; }
+        //az sym veee
         }
     }
 
