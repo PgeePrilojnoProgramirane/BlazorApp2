@@ -42,3 +42,5 @@ app.MapControllers();
 app.MapFallbackToFile("index.html");
 
 app.Run();
+
+//Miroslav Kushtilov passed through here
